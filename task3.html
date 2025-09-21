@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Task 3 — Table & Form</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body><div class="container">
+<header class="header"><img src="images/logo.png" alt="logo" class="logo" /><h1>Task 3 — Table & Form</h1></header>
+<nav class="navbar"><ul><li><a href="index.html">Home</a></li><li><a href="task1.html">Task1</a></li><li><a href="task2.html">Task2</a></li><li><a href="task3.html">Task3</a></li></ul></nav>
+<main class="page">
+<section class="table-card"><h2 id="table-heading">Student Grades</h2>
+<table id="grades"><thead><tr><th>Name</th><th>Subject</th><th>Grade</th></tr></thead><tbody>
+<tr><td>Aigerim</td><td>Web Development</td><td>92</td></tr>
+<tr class="highlight-row"><td>Nurbol</td><td>Design</td><td>88</td></tr>
+<tr><td>Adlet</td><td>Databases</td><td>79</td></tr>
+<tr><td>Saltanat</td><td>Networking</td><td>85</td></tr>
+</tbody></table></section>
+<section class="form-card"><h2>Feedback Form</h2>
+<form><label for="name">Name</label><input type="text" id="name" name="name" required>
+<label for="email">Email</label><input type="email" id="email" name="email" required>
+<label for="role">Role</label><select id="role" name="role"><option>Student</option><option>Teacher</option><option>Other</option></select>
+<label>Do you like this assignment?</label><div><input type="radio" id="yes" name="like" value="yes"><label for="yes">Yes</label><input type="radio" id="no" name="like" value="no"><label for="no">No</label></div>
+<label for="comments">Comments</label><textarea id="comments" name="comments" rows="5"></textarea>
+<button class="submit" type="submit">Submit</button></form></section>
+<footer class="footer">© Darina Konakbaeva</footer></main></div></body></html>
